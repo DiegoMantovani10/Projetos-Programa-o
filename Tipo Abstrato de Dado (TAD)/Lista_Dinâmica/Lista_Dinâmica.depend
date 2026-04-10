@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1763551370 source:e:\tipo abstrato de dado (tad)\lista_dinâmica\main.cpp
+	<iostream>
+	"Lista.h"
+	<locale.h>
+
+1763557574 e:\tipo abstrato de dado (tad)\lista_dinâmica\lista.h
+

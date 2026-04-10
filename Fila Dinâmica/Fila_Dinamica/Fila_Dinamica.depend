@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1759928748 source:c:\users\aluno\desktop\fila dinâmica\fila_dinamica\main.cpp
+	<iostream>
+	<locale.h>
+	<windows.h>
+	"Fila_Dinamica.h"
+
+1759928777 c:\users\aluno\desktop\fila dinâmica\fila_dinamica\fila_dinamica.h
+
+1759927573 source:c:\users\aluno\desktop\fila dinâmica\fila_dinamica\fila_dinamica.cpp
+	<iostream>
+	"Fila_Dinamica.h"
+
+1759974051 source:d:\pasta usuários w10 (não apagar)\desktop\fila dinâmica\fila_dinamica\main.cpp
+	<iostream>
+	<locale.h>
+	<windows.h>
+	"Fila_Dinamica.h"
+
+1759975683 d:\pasta usuários w10 (não apagar)\desktop\fila dinâmica\fila_dinamica\fila_dinamica.h
+
+1759975756 source:d:\pasta usuários w10 (não apagar)\desktop\fila dinâmica\fila_dinamica\fila_dinamica.cpp
+	<iostream>
+	"Fila_Dinamica.h"
+

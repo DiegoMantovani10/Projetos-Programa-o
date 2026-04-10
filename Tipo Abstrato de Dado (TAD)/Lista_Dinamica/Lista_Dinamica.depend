@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1764704516 source:e:\tipo abstrato de dado (tad)\lista_dinamica\lista_dinamica.cpp
+	<iostream>
+	"Lista_Dinamica.h"
+
+1764704420 e:\tipo abstrato de dado (tad)\lista_dinamica\lista_dinamica.h
+
+1764612714 source:e:\tipo abstrato de dado (tad)\lista_dinamica\main.cpp
+	<iostream>
+	"Lista_Dinamica.h"
+	<windows.h>
+
+1764612714 source:d:\tipo abstrato de dado (tad)\lista_dinamica\main.cpp
+	<iostream>
+	"Lista_Dinamica.h"
+	<windows.h>
+
+1764704420 d:\tipo abstrato de dado (tad)\lista_dinamica\lista_dinamica.h
+

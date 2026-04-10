@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1770903436 source:c:\users\aluno\desktop\estrutura de dados 2\sort\sort.cpp
+	<iostream>
+	"sort.h"
+
+1770902732 c:\users\aluno\desktop\estrutura de dados 2\sort\sort.h
+
+1770902913 source:c:\users\aluno\desktop\estrutura de dados 2\sort\main.cpp
+	<iostream>
+	"sort.h"
+	<locale.h>
+
+1770907558 source:e:\estrutura de dados 2\sort\sort.cpp
+	<iostream>
+	"sort.h"
+
+1770902734 e:\estrutura de dados 2\sort\sort.h
+
+1770903562 source:e:\estrutura de dados 2\sort\main.cpp
+	<iostream>
+	"sort.h"
+	<locale.h>
+

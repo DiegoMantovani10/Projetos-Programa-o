@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1759337414 source:e:\estrutura de dados - fila\fila2\main.cpp
+	<iostream>
+	<locale.h>
+	<windows.h>
+	"Fila2.h"
+
+1759341136 e:\estrutura de dados - fila\fila2\fila2.h
+	<iostream>
+
+1759339698 source:e:\estrutura de dados - fila\fila2\fila2.cpp
+	<iostream>
+	<locale.h>
+	<windows.h>
+	"Fila2.h"
+

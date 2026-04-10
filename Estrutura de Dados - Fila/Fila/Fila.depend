@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1759325533 source:c:\users\aluno\desktop\estrutura de dados - fila\fila\fila.cpp
+	<iostream>
+	<locale.h>
+	<windows.h>
+	"Fila.h"
+
+1759325561 c:\users\aluno\desktop\estrutura de dados - fila\fila\fila.h
+	<iostream>
+
+1759325603 source:c:\users\aluno\desktop\estrutura de dados - fila\fila\main.cpp
+	<iostream>
+	<locale.h>
+	<windows.h>
+	"Fila.h"
+

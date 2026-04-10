@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1765204886 source:e:\tipo abstrato de dado (tad)\lista_video\lista_video.cpp
+	<iostream>
+	"Lista_Video.h"
+
+1765204786 e:\tipo abstrato de dado (tad)\lista_video\lista_video.h
+
+1765204886 source:e:\tipo abstrato de dado (tad)\lista_video\main.cpp
+	<iostream>
+	"Lista_Video.h"
+	<windows.h>
+

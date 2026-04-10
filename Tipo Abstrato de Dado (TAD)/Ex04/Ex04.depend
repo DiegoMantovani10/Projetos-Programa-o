@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1758721958 source:e:\tipo abstrato de dado (tad)\ex04\funcionario.cpp
+	<iostream>
+	"Funcionario.h"
+	<stdlib.h>
+	<string.h>
+
+1758720586 e:\tipo abstrato de dado (tad)\ex04\funcionario.h
+	<iostream>
+	<string.h>
+
+1758720586 source:e:\tipo abstrato de dado (tad)\ex04\main.cpp
+	<iostream>
+	"Funcionario.h"
+	<locale.h>
+	<windows.h>
+	<string.h>
+

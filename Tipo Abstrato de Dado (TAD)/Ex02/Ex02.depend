@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1757509901 source:c:\users\aluno\desktop\tipo abstrato de dado (tad)\ex02\main.cpp
+	<iostream>
+	<locale>
+	"Jogador.h"
+
+1757510661 c:\users\aluno\desktop\tipo abstrato de dado (tad)\ex02\jogador.h
+
+1757524532 source:d:\pasta usuários w10 (não apagar)\desktop\tipo abstrato de dado (tad)\ex02\main.cpp
+	<iostream>
+	<locale>
+	"Jogador.h"
+
+1757524158 d:\pasta usuários w10 (não apagar)\desktop\tipo abstrato de dado (tad)\ex02\jogador.h
+
+1757526236 source:d:\pasta usuários w10 (não apagar)\desktop\tipo abstrato de dado (tad)\ex02\jogador.cpp
+	<iostream>
+	"Jogador.h"
+

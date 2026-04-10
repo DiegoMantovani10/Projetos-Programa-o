@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1758716124 source:e:\tipo abstrato de dado (tad)\ex03\main.cpp
+	<iostream>
+	"Pilha_Dinamica.h"
+	<locale.h>
+	<windows.h>
+
+1758716178 e:\tipo abstrato de dado (tad)\ex03\pilha_dinamica.h
+
+1758716124 source:e:\tipo abstrato de dado (tad)\ex03\pilha_dinamica.cpp
+	<iostream>
+	"Pilha_Dinamica.h"
+	<stdlib.h>
+

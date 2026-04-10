@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1757509052 source:c:\users\aluno\desktop\tipo abstrato de dado (tad)\ex01\esfera.cpp
+	<iostream>
+	<cmath>
+	"Esfera.h"
+
+1757508524 c:\users\aluno\desktop\tipo abstrato de dado (tad)\ex01\esfera.h
+
+1757509174 source:c:\users\aluno\desktop\tipo abstrato de dado (tad)\ex01\main.cpp
+	<iostream>
+	<locale>
+	<cmath>
+	"Esfera.h"
+
